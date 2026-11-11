@@ -1,10 +1,20 @@
-# precrash — a video-blind control for a composite accident-anticipation metric
+# precrash — trivial controls for earliness-based evaluation
 
 Code, submissions and score log for the paper
 
-> **Composite Timing Metrics Do Not Measure Warning Capability:
-> A Video-Blind Constant Matches the Eighth of Thirteen Teams, and the
-> Corrected Protocol Needs Correcting**
+> **Can a composite score tell you that an early-decision system works?
+> A threshold, an audit, and a repair**
+
+## Reproducing the paper's tables and figures
+
+| script | reproduces |
+| --- | --- |
+| `theory/aggregations.py` | Table 1 — the threshold for ten ways of combining accuracy with promptness |
+| `theory/etsc_thresholds.py` | Table 2 — trivial controls on the early time-series classification benchmarks |
+| `nexar/sweep_duty.py` | Figure 4 — coverage against duty cycle on the held-out clips |
+| `theory/make_figures.py` | Figures 1 and 4 |
+
+The first two need only Python's standard library.
 
 ## The result, in one line
 

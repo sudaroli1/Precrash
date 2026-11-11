@@ -50,3 +50,12 @@ tits/*.bbl
 tits/*.blg
 tits/new/
 data/sample_submission.csv
+
+# Venue-specific manuscript builds. Kept locally; not part of the public
+# record, which is the code and the measurements.
+tip/
+trc/
+springer-ml/
+dmkd/
+arxiv/
+etsc-refs/
