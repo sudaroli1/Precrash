@@ -2,8 +2,8 @@
 
 Code, submissions and score log for the paper
 
-> **Can a composite score tell you that an early-decision system works?
-> A threshold, an audit, and a repair**
+> **Evaluating systems that must decide early: a bound from baselines that
+> read nothing**
 
 ## Reproducing the paper's tables and figures
 
