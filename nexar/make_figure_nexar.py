@@ -66,7 +66,7 @@ def main():
          "#7f7f7f", "-.", 1.4),
     ]
 
-    fig, ax = plt.subplots(figsize=(3.4, 2.9), dpi=300)
+    fig, ax = plt.subplots(figsize=(3.4, 2.9), dpi=400)
     ax.plot([0, 1], [0, 1], color="#cccccc", lw=0.8, zorder=1)
     for lab, cur, c, ls, lw in series:
         d, v = sweep(cur, te)
@@ -75,8 +75,12 @@ def main():
     dc, vc = sweep(controls.build("constant_0.51", te), te)
     ax.plot([1], [1], marker="o", ms=7, mfc="#ff7f0e", mec="black", mew=0.8,
             ls="none", zorder=5, label="constant 0.51 (reads nothing)")
-    ax.annotate("a warning that never\nturns off: the published\nmetric's maximum",
-                xy=(1.0, 1.0), xytext=(0.47, 0.72), fontsize=6.0,
+    # Not "the composite's maximum": discrimination is at chance here, so the
+    # composite demonstrably is not maximised at this corner. The earliness
+    # terms are, which is the whole point -- the two halves peak in different
+    # places and the unbounded half decides the sum.
+    ax.annotate("a warning that never turns off:\nwhere the earliness terms,\nnot the composite, are maximised",
+                xy=(1.0, 1.0), xytext=(0.40, 0.74), fontsize=5.8,
                 ha="left", va="top",
                 arrowprops=dict(arrowstyle="->", lw=0.7, color="black"))
 
