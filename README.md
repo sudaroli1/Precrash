@@ -7,12 +7,17 @@ Code, submissions and score log for the paper
 
 ## Reproducing the paper's tables and figures
 
+Numbering follows the manuscript submitted to *Pattern Recognition*
+(PR-D-26-16780).
+
 | script | reproduces |
 | --- | --- |
 | `theory/aggregations.py` | Table 1 — the threshold for ten ways of combining accuracy with promptness |
-| `theory/etsc_thresholds.py` | Table 2 — trivial controls on the early time-series classification benchmarks |
-| `nexar/sweep_duty.py` | Figure 4 — coverage against duty cycle on the held-out clips |
-| `theory/make_figures.py` | Figures 1 and 4 |
+| `theory/etsc_thresholds.py` | Table 5 — trivial controls on the early time-series classification benchmarks |
+| `nexar/bootstrap.py` | Table 8 — clip-level bootstrap intervals and paired differences |
+| `theory/make_figures.py` | Figures 1 and 3 |
+| `nexar/sweep_duty.py` | Figure 3 — coverage against duty cycle on the held-out clips |
+| `nexar/make_figure_nexar.py` | Figure 4 — the warning operating characteristic |
 
 The first two need only Python's standard library.
 
